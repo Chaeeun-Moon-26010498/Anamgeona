@@ -1,0 +1,36 @@
+{
+  "app": "안암거나",
+  "version": 6,
+  "snapshot": "2026-12-12-menu4",
+  "origin": "서관",
+  "point": [
+    127.031618,
+    37.588708
+  ],
+  "walk": 10,
+  "members": [
+    {
+      "budget": 8500,
+      "cuisine": "분식",
+      "dish": "떡볶이",
+      "taste": "",
+      "mild": false,
+      "customBudget": true
+    },
+    {
+      "budget": null,
+      "cuisine": "일식",
+      "dish": "우동",
+      "taste": "",
+      "mild": false,
+      "customBudget": false
+    },
+    {
+      "budget": 10000,
+      "cuisine": "멕시칸",
+      "dish": "타코",
+      "taste": "",
+      "mild": false
+    }
+  ]
+}
