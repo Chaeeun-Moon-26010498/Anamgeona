@@ -1,0 +1,19 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="kakao-map-key" content=""><title>안암거나 · 고려대학교 서울캠퍼스</title><style>/* style.css */</style></head>
+<body><header><div class="bar"><a class="brand" href="#home" id="home"><span class="logo" aria-hidden="true">◒</span>안암거나</a><nav aria-label="화면 선택"><button data-view="setup">메뉴 선택</button><button data-view="results">추천 식당</button><button data-view="data">식당 목록</button></nav></div></header>
+<main><div class="intro"><div><p class="loc"><i></i> 고려대학교 서울캠퍼스</p><h1 id="title"></h1><p id="subtitle"></p></div><div class="mark-dish" aria-hidden="true"><b>◒</b><i></i><em></em></div></div>
+<div class="layout"><section id="panel" aria-label="식사 조건과 추천"></section><aside><section class="mapbox" id="campusMap" aria-labelledby="mapTitle">
+<div class="between"><h2 id="mapTitle">캠퍼스 식당 지도</h2><span class="micro" id="mapProvider">기본 지도</span></div>
+<div class="mapstage" id="mapStage">
+  <canvas id="map" width="650" height="450" tabindex="0" aria-label="캠퍼스 지도. 방향키로 이동, 더하기와 빼기로 확대·축소, Home으로 기본 보기"></canvas>
+  <div id="kakaoMap" aria-label="카카오맵" hidden></div>
+  <div class="mapZoom" role="group" aria-label="지도 배율"><button id="zoomIn" aria-label="지도 확대" title="지도 확대">+</button><button id="zoomOut" aria-label="지도 축소" title="지도 축소">−</button></div>
+</div>
+<div class="maptools"><button class="pinAction" id="pickOrigin" aria-pressed="false">지도에서 출발지 선택</button><button class="mapReset" id="resetMap">기본 보기</button></div>
+<div class="legend"><span><b class="pin"></b> <span id="pinLegend">주변 식당</span></span><span><b class="start"></b> 출발지</span></div><div id="mapInfo" class="mapinfo" role="status"></div>
+<div class="mapLinks"><a id="mapExternal" href="https://map.kakao.com" target="_blank" rel="noopener noreferrer">카카오맵에서 열기 ↗</a><button class="textbutton" id="mapConnect">카카오맵 연결</button></div>
+<p class="sub" id="mapNotice" role="status" hidden></p><a class="attrib" id="osmCredit" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">지도 © OpenStreetMap 기여자</a>
+</section><div class="asidebox"><h3>추천 기준</h3><p>모두의 메뉴와 예산이 맞는 곳을 먼저 찾아요. 취향이 갈리면 함께 주문할 대안과 달라지는 조건을 보여줘요.</p><button id="how" class="textbutton">자세히 보기 ↗</button></div><section class="asidebox"><h3>검색 조건</h3><div class="filebuttons"><button class="textbutton" id="saveSettings">조건 저장</button><button class="textbutton" id="loadSettings">불러오기</button></div><input hidden id="loadFile" type="file" accept=".json,application/json"><p class="sub" id="fileStatus" role="status"></p></section></aside></div>
+</main><footer>안암거나 · 2026010498 문채은 <span>공개 자료 기준일은 식당 목록에서 확인</span></footer>
+<dialog id="mapConfig"><form method="dialog"><h2>카카오맵 연결</h2><p id="mapSetupText"></p><label class="field" id="keyField">카카오 JavaScript 키<input type="text" id="publicMapKey" autocomplete="off" spellcheck="false"></label><div class="mapConfigActions"><button type="button" class="primary" id="applyMapKey">연결</button><button value="close" class="plain">닫기</button></div></form></dialog>
+<dialog id="help"><h2>추천 기준</h2><p>선택한 출발지에서 도보 시간 안에 있는 식당 중, 각자가 고른 음식 종류·메뉴·예산을 모두 만족하는 곳을 찾습니다. 모든 조건이 일치하지 않으면 원하는 음식을 먹을 수 있는 사람이 많은 식당부터 보여줘요. ‘예산 우선’을 선택하면 개인 예산 안의 대체 메뉴부터 골라요. 양념 별도 조건은 대안에도 적용합니다.</p><h3>맛과 재료는 어떻게 반영되나요?</h3><p>메뉴에 적힌 특징이 일치하면 우선 추천합니다. 같은 단계에서는 다국어 MiniLM 모델이 계산한 메뉴 설명과 선호의 유사도를 비교합니다. 모임에서는 선호가 가장 덜 맞는 사람의 점수부터 비교해요. 선호를 비워 두면 조건 안에서 저렴한 메뉴를 골라요.</p><h3>실행 방법</h3><p><code>index.html</code>을 열면 설치 없이 사용할 수 있어요. 현재 방식은 <b id="modelMode">저장된 AI 분석값 사용</b>입니다. Windows에서 모델을 직접 실행하려면 64비트 Python 3.12 설치 후 <code>run_live.bat</code>을 여세요. 두 방식의 선택 화면은 같아요.</p><button class="primary" id="closeHelp">닫기</button></dialog>
+<script>const DATA=/* DATA */;</script><script>/* walking.js */</script><script>/* engine.js */</script><script>/* map.js */</script><script>/* ui.js */</script></body></html>
